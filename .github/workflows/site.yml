@@ -8,10 +8,6 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: pages
-  cancel-in-progress: false
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -34,19 +30,8 @@ jobs:
         run: mkdocs build --strict
       - name: Build the search index
         run: npx --yes pagefind@1.6.0
-      - uses: actions/upload-pages-artifact@v3
+      # The site is not published anywhere yet; the build is kept as an artifact.
+      - uses: actions/upload-artifact@v4
         with:
+          name: site
           path: site
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4

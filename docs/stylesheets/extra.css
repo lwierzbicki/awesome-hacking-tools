@@ -1,8 +1,206 @@
+/* Cyberpunk theme: one dark scheme, neon cyan / magenta / yellow on near-black.
+   Selected in mkdocs.yml as `scheme: cyberpunk`. No web fonts and no images:
+   everything is system fonts and CSS gradients. */
+[data-md-color-scheme="cyberpunk"] {
+  color-scheme: dark;
+
+  --aht-bg: #06070c;
+  --aht-surface: #0c0f18;
+  --aht-surface-2: #121624;
+  --aht-cyan: #00f0ff;
+  --aht-magenta: #ff2a6d;
+  --aht-yellow: #fcee0a;
+  --aht-text: #c8d3e6;
+  --aht-dim: #7d8aa5;
+  --aht-line: rgba(0, 240, 255, 0.22);
+  --aht-mono: ui-monospace, "JetBrains Mono", "Cascadia Code", "Fira Code", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+
+  --md-default-bg-color: var(--aht-bg);
+  --md-default-bg-color--light: rgba(6, 7, 12, 0.7);
+  --md-default-bg-color--lighter: rgba(6, 7, 12, 0.3);
+  --md-default-bg-color--lightest: rgba(6, 7, 12, 0.12);
+  --md-default-fg-color: var(--aht-text);
+  --md-default-fg-color--light: var(--aht-dim);
+  --md-default-fg-color--lighter: rgba(200, 211, 230, 0.32);
+  --md-default-fg-color--lightest: rgba(200, 211, 230, 0.12);
+
+  --md-primary-fg-color: var(--aht-bg);
+  --md-primary-fg-color--light: var(--aht-surface);
+  --md-primary-fg-color--dark: #000;
+  --md-primary-bg-color: var(--aht-cyan);
+  --md-primary-bg-color--light: rgba(0, 240, 255, 0.7);
+  --md-accent-fg-color: var(--aht-yellow);
+  --md-accent-fg-color--transparent: rgba(252, 238, 10, 0.1);
+  --md-accent-bg-color: var(--aht-bg);
+
+  --md-typeset-color: var(--aht-text);
+  --md-typeset-a-color: var(--aht-cyan);
+  --md-typeset-kbd-color: var(--aht-surface-2);
+  --md-typeset-kbd-accent-color: var(--aht-cyan);
+  --md-typeset-kbd-border-color: #000;
+  --md-typeset-mark-color: rgba(252, 238, 10, 0.3);
+  --md-code-fg-color: var(--aht-cyan);
+  --md-code-bg-color: rgba(0, 240, 255, 0.07);
+  --md-footer-fg-color: var(--aht-text);
+  --md-footer-fg-color--light: var(--aht-dim);
+  --md-footer-fg-color--lighter: rgba(200, 211, 230, 0.4);
+  --md-footer-bg-color: #030407;
+  --md-footer-bg-color--dark: #000;
+  --md-shadow-z1: 0 0 0.6rem rgba(0, 240, 255, 0.08);
+  --md-shadow-z2: 0 0 1rem rgba(0, 240, 255, 0.16);
+  --md-shadow-z3: 0 0 1.4rem rgba(255, 42, 109, 0.22);
+  --md-code-font-family: var(--aht-mono);
+}
+
+/* Backdrop: a faint perspective-less grid plus two neon glows. */
+[data-md-color-scheme="cyberpunk"] body {
+  background-color: var(--aht-bg);
+  background-image:
+    radial-gradient(60rem 30rem at 85% -10%, rgba(255, 42, 109, 0.13), transparent 60%),
+    radial-gradient(50rem 28rem at 0% 0%, rgba(0, 240, 255, 0.1), transparent 60%),
+    linear-gradient(rgba(0, 240, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 240, 255, 0.045) 1px, transparent 1px);
+  background-size: auto, auto, 2.4rem 2.4rem, 2.4rem 2.4rem;
+  background-attachment: fixed;
+}
+/* Scanlines over everything; never intercepts input. */
+[data-md-color-scheme="cyberpunk"] body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  background: repeating-linear-gradient(to bottom, rgba(0, 0, 0, 0.16) 0 1px, transparent 1px 3px);
+  opacity: 0.5;
+}
+[data-md-color-scheme="cyberpunk"] ::selection {
+  background: var(--aht-magenta);
+  color: #000;
+}
+[data-md-color-scheme="cyberpunk"] {
+  scrollbar-color: var(--aht-cyan) var(--aht-surface);
+}
+
+/* Header and tabs. */
+[data-md-color-scheme="cyberpunk"] .md-header {
+  background: rgba(6, 7, 12, 0.88);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--aht-cyan);
+  box-shadow: 0 0 1.2rem rgba(0, 240, 255, 0.25);
+}
+[data-md-color-scheme="cyberpunk"] .md-header__title {
+  font-family: var(--aht-mono);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-shadow: 0.06em 0 var(--aht-magenta), -0.06em 0 rgba(0, 240, 255, 0.6);
+}
+[data-md-color-scheme="cyberpunk"] .md-header__button.md-logo {
+  color: var(--aht-yellow);
+}
+[data-md-color-scheme="cyberpunk"] .md-source {
+  font-family: var(--aht-mono);
+}
+
+/* Sidebars. */
+[data-md-color-scheme="cyberpunk"] .md-nav {
+  font-family: var(--aht-mono);
+  font-size: 0.66rem;
+}
+[data-md-color-scheme="cyberpunk"] .md-nav__title {
+  color: var(--aht-magenta);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+[data-md-color-scheme="cyberpunk"] .md-nav__link {
+  color: var(--aht-dim);
+}
+[data-md-color-scheme="cyberpunk"] .md-nav__link:is(:hover, :focus) {
+  color: var(--aht-yellow);
+}
+[data-md-color-scheme="cyberpunk"] .md-nav__link--active,
+[data-md-color-scheme="cyberpunk"] .md-nav__item .md-nav__link--active {
+  color: var(--aht-cyan);
+  text-shadow: 0 0 0.5em rgba(0, 240, 255, 0.6);
+}
+[data-md-color-scheme="cyberpunk"] .md-nav__link--active::before {
+  content: "> ";
+  color: var(--aht-magenta);
+}
+@media screen and (max-width: 76.2344em) {
+  [data-md-color-scheme="cyberpunk"] .md-nav--primary,
+  [data-md-color-scheme="cyberpunk"] .md-nav--primary .md-nav,
+  [data-md-color-scheme="cyberpunk"] .md-nav--primary .md-nav__title {
+    background: var(--aht-surface);
+  }
+}
+
+/* Headings. */
+[data-md-color-scheme="cyberpunk"] .md-typeset :is(h1, h2, h3, h4) {
+  font-family: var(--aht-mono);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset h1 {
+  position: relative;
+  margin-bottom: 1.2em;
+  padding-bottom: 0.5em;
+  color: var(--aht-yellow);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-shadow: 0.05em 0.03em 0 var(--aht-magenta), -0.05em -0.03em 0 rgba(0, 240, 255, 0.75);
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--aht-magenta) 0 6rem, var(--aht-cyan) 6rem 6.6rem, transparent 6.6rem 7.2rem, var(--aht-line) 7.2rem);
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset h2 {
+  color: var(--aht-cyan);
+  text-transform: uppercase;
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset h2::before {
+  content: "// ";
+  color: var(--aht-magenta);
+}
+
+/* Links. */
+[data-md-color-scheme="cyberpunk"] .md-typeset a {
+  text-decoration: none;
+  transition: color 120ms, text-shadow 120ms;
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset a:is(:hover, :focus) {
+  color: var(--aht-yellow);
+  text-shadow: 0 0 0.6em rgba(252, 238, 10, 0.55);
+}
+[data-md-color-scheme="cyberpunk"] :focus-visible {
+  outline: 2px solid var(--aht-yellow);
+  outline-offset: 2px;
+}
+
 /* Tool entries on the category pages. */
 .md-typeset h3 {
   margin-top: 1.6em;
   padding-top: 1em;
-  border-top: 1px solid var(--md-default-fg-color--lightest);
+  border-top: 1px solid var(--aht-line, var(--md-default-fg-color--lightest));
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset h3 {
+  border-image: linear-gradient(90deg, var(--aht-cyan), transparent 70%) 1;
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset h3::before {
+  content: "> ";
+  color: var(--aht-magenta);
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset h3:target {
+  text-shadow: 0 0 0.7em rgba(0, 240, 255, 0.8);
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset h3:target::before {
+  content: ">> ";
+  color: var(--aht-yellow);
 }
 .md-typeset h3 + p {
   margin-top: 0.4em;
@@ -12,6 +210,10 @@
   font-size: 0.68rem;
   color: var(--md-default-fg-color--light);
 }
+[data-md-color-scheme="cyberpunk"] .md-typeset .aht-meta,
+[data-md-color-scheme="cyberpunk"] .md-typeset .aht-tagcloud {
+  font-family: var(--aht-mono);
+}
 .md-typeset .aht-meta code {
   font-size: 0.95em;
 }
@@ -19,22 +221,96 @@
   line-height: 2;
   font-size: 0.72rem;
 }
+[data-md-color-scheme="cyberpunk"] .md-typeset code {
+  border: 1px solid rgba(0, 240, 255, 0.25);
+  border-radius: 0;
+}
+/* The first chip on a meta line is the language. */
+[data-md-color-scheme="cyberpunk"] .md-typeset .aht-meta > code:first-child {
+  color: var(--aht-yellow);
+  background: rgba(252, 238, 10, 0.08);
+  border-color: rgba(252, 238, 10, 0.4);
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset kbd {
+  border-radius: 0;
+  box-shadow: 0 0 0 1px var(--aht-cyan), 0 0 0.6rem rgba(0, 240, 255, 0.35);
+  color: var(--aht-cyan);
+}
 
-/* Pagefind search: follow the Material palette, light and dark. */
+/* Category cards on the home page: cut corners, neon edge. */
+[data-md-color-scheme="cyberpunk"] .md-typeset .grid.cards > :is(ul, ol) > li {
+  position: relative;
+  border: 1px solid var(--aht-line);
+  border-left: 3px solid var(--aht-cyan);
+  border-radius: 0;
+  background: linear-gradient(135deg, rgba(0, 240, 255, 0.06), rgba(255, 42, 109, 0.04)), var(--aht-surface);
+  clip-path: polygon(0 0, calc(100% - 1rem) 0, 100% 1rem, 100% 100%, 0.8rem 100%, 0 calc(100% - 0.8rem));
+  font-family: var(--aht-mono);
+  transition: border-color 150ms, background-color 150ms, transform 150ms;
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset .grid.cards > :is(ul, ol) > li:is(:hover, :focus-within) {
+  border-color: var(--aht-magenta);
+  border-left-color: var(--aht-yellow);
+  background: linear-gradient(135deg, rgba(255, 42, 109, 0.12), rgba(0, 240, 255, 0.05)), var(--aht-surface-2);
+  box-shadow: none;
+  transform: translateY(-2px);
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset .grid.cards > :is(ul, ol) > li p:last-child {
+  color: var(--aht-dim);
+  font-size: 0.68rem;
+}
+
+/* Tables, rules, footer. */
+[data-md-color-scheme="cyberpunk"] .md-typeset hr {
+  border-bottom: 1px solid var(--aht-line);
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset table:not([class]) {
+  border: 1px solid var(--aht-line);
+  border-radius: 0;
+  background: var(--aht-surface);
+}
+[data-md-color-scheme="cyberpunk"] .md-typeset table:not([class]) th {
+  color: var(--aht-cyan);
+  font-family: var(--aht-mono);
+  text-transform: uppercase;
+}
+[data-md-color-scheme="cyberpunk"] .md-footer {
+  border-top: 1px solid var(--aht-magenta);
+  font-family: var(--aht-mono);
+}
+[data-md-color-scheme="cyberpunk"] .md-top {
+  border: 1px solid var(--aht-cyan);
+  border-radius: 0;
+  background: var(--aht-surface);
+  color: var(--aht-cyan);
+  font-family: var(--aht-mono);
+}
+
+/* Pagefind search dialog and header trigger. */
 body {
-  --pf-font: var(--md-text-font-family);
+  --pf-font: var(--aht-mono, var(--md-text-font-family));
   --pf-text: var(--md-default-fg-color);
   --pf-text-secondary: var(--md-default-fg-color--light);
   --pf-text-muted: var(--md-default-fg-color--light);
-  --pf-background: var(--md-default-bg-color);
-  --pf-border: var(--md-default-fg-color--lighter);
+  --pf-background: var(--aht-surface, var(--md-default-bg-color));
+  --pf-border: var(--aht-line, var(--md-default-fg-color--lighter));
   --pf-border-focus: var(--md-accent-fg-color);
-  --pf-hover: var(--md-default-fg-color--lightest);
+  --pf-hover: rgba(0, 240, 255, 0.1);
   --pf-mark: var(--md-accent-fg-color);
   --pf-outline-focus: var(--md-accent-fg-color);
+  --pf-border-radius: 0;
 }
 .md-header__inner .aht-search {
   flex: 0 1 15rem;
   min-width: 0;
   margin: 0 0.4rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-md-color-scheme="cyberpunk"] * {
+    transition: none !important;
+  }
+}
+[data-md-color-scheme="cyberpunk"] pagefind-modal * {
+  scrollbar-color: var(--aht-cyan) var(--aht-surface);
 }

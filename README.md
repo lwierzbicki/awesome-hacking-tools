@@ -2,9 +2,7 @@
 
 A curated, categorized and searchable directory of offensive-security tools.
 
-**Browse and search the site: <https://labs.willowrootsec.com/awesome-hacking-tools/>**
-
-Every tool has one category, a set of tags, a one-line description, and facts refreshed from GitHub (language, stars, last push, archived state). The list below and the website are both generated from one file, [`data/tools.yaml`](data/tools.yaml).
+Every tool has one category, a set of tags, a one-line description, and facts refreshed from GitHub (language, stars, last push, archived state). The list below and a searchable static site (cyberpunk-themed; not hosted yet, build it locally with the commands under [How it is built](#how-it-is-built)) are both generated from one file, [`data/tools.yaml`](data/tools.yaml).
 
 Every entry is a link to a public source repository. This repository hosts no exploit code. Use these tools only against systems you are authorized to test.
 
@@ -546,7 +544,7 @@ flowchart LR
   tools[("data/tools.yaml")] --> build["scripts/build.py"]
   build --> readme["README.md"]
   build --> docs["docs/ pages"]
-  docs --> mkdocs["mkdocs build"] --> pagefind["pagefind"] --> pages["GitHub Pages"]
+  docs --> mkdocs["mkdocs build"] --> pagefind["pagefind"] --> site["site/ (static, searchable)"]
   gh["GitHub API"] -. "scripts/enrich.py" .-> tools
 ```
 

@@ -1,6 +1,6 @@
 # awesome-hacking-tools Agent Instructions
 
-A curated directory of offensive-security tools: one data file, a generated README, and a generated MkDocs Material site with Pagefind search, published to GitHub Pages.
+A curated directory of offensive-security tools: one data file, a generated README, and a generated MkDocs Material site with Pagefind search. The site is not hosted yet (GitHub Pages is off; do not publish it under a `willowrootsec` domain); CI builds it as an artifact.
 
 ## Data flow
 

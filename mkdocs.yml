@@ -1,6 +1,5 @@
 site_name: Awesome Hacking Tools
 site_description: A curated, categorized and searchable directory of offensive-security tools.
-site_url: https://labs.willowrootsec.com/awesome-hacking-tools/
 repo_url: https://github.com/lwierzbicki/awesome-hacking-tools
 repo_name: lwierzbicki/awesome-hacking-tools
 edit_uri: ""
@@ -34,22 +33,12 @@ theme:
   name: material
   font: false
   icon:
-    logo: material/toolbox-outline
+    logo: material/console-line
+  # One dark scheme, defined in docs/stylesheets/extra.css.
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: blue grey
-      accent: teal
-      toggle:
-        icon: material/weather-night
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: blue grey
-      accent: teal
-      toggle:
-        icon: material/weather-sunny
-        name: Switch to light mode
+    scheme: cyberpunk
+    primary: custom
+    accent: custom
   features:
     - navigation.top
     - toc.follow
