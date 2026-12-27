@@ -2,7 +2,7 @@
 
 A curated, categorized and searchable directory of offensive-security tools.
 
-**Browse and search the site: <https://lwierzbicki.github.io/awesome-hacking-tools/>**
+**Browse and search the site: <https://labs.willowrootsec.com/awesome-hacking-tools/>**
 
 Every tool has one category, a set of tags, a one-line description, and facts refreshed from GitHub (language, stars, last push, archived state). The list below and the website are both generated from one file, [`data/tools.yaml`](data/tools.yaml).
 
