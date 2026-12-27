@@ -1,0 +1,40 @@
+/* Tool entries on the category pages. */
+.md-typeset h3 {
+  margin-top: 1.6em;
+  padding-top: 1em;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+.md-typeset h3 + p {
+  margin-top: 0.4em;
+}
+.md-typeset .aht-meta {
+  margin-top: -0.4em;
+  font-size: 0.68rem;
+  color: var(--md-default-fg-color--light);
+}
+.md-typeset .aht-meta code {
+  font-size: 0.95em;
+}
+.md-typeset .aht-tagcloud {
+  line-height: 2;
+  font-size: 0.72rem;
+}
+
+/* Pagefind search: follow the Material palette, light and dark. */
+body {
+  --pf-font: var(--md-text-font-family);
+  --pf-text: var(--md-default-fg-color);
+  --pf-text-secondary: var(--md-default-fg-color--light);
+  --pf-text-muted: var(--md-default-fg-color--light);
+  --pf-background: var(--md-default-bg-color);
+  --pf-border: var(--md-default-fg-color--lighter);
+  --pf-border-focus: var(--md-accent-fg-color);
+  --pf-hover: var(--md-default-fg-color--lightest);
+  --pf-mark: var(--md-accent-fg-color);
+  --pf-outline-focus: var(--md-accent-fg-color);
+}
+.md-header__inner .aht-search {
+  flex: 0 1 15rem;
+  min-width: 0;
+  margin: 0 0.4rem;
+}

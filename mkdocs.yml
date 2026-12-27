@@ -1,0 +1,75 @@
+site_name: Awesome Hacking Tools
+site_description: A curated, categorized and searchable directory of offensive-security tools.
+site_url: https://lwierzbicki.github.io/awesome-hacking-tools/
+repo_url: https://github.com/lwierzbicki/awesome-hacking-tools
+repo_name: lwierzbicki/awesome-hacking-tools
+edit_uri: ""
+
+nav:
+  # BEGIN GENERATED NAV
+  - Home: index.md
+  - Reconnaissance & OSINT: categories/recon-osint.md
+  - Subdomain & DNS: categories/subdomain-dns.md
+  - Scanning & Enumeration: categories/scanning-enum.md
+  - Web Application: categories/web-app.md
+  - Fuzzing & Content Discovery: categories/fuzzing.md
+  - Exploitation Frameworks: categories/exploitation.md
+  - Post-Exploitation & C2: categories/post-exploitation-c2.md
+  - Privilege Escalation: categories/priv-esc.md
+  - Active Directory: categories/active-directory.md
+  - Credential Access & Password: categories/credentials.md
+  - Wireless: categories/wireless.md
+  - Network & MITM: categories/network-mitm.md
+  - Cloud & Container: categories/cloud-container.md
+  - Mobile: categories/mobile.md
+  - Reverse Engineering & Binary: categories/reversing-binary.md
+  - Forensics & IR: categories/forensics-ir.md
+  - Payloads & Evasion: categories/payloads-evasion.md
+  - Wordlists & Payload Lists: categories/wordlists.md
+  - Miscellaneous & Reporting: categories/misc.md
+  - Tags: tags.md
+  # END GENERATED NAV
+
+theme:
+  name: material
+  font: false
+  icon:
+    logo: material/toolbox-outline
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.top
+    - toc.follow
+
+# Search is Pagefind, built over the finished HTML (see pagefind.yml), so the
+# built-in search plugin is off.
+plugins: []
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - pymdownx.keys
+  - toc:
+      permalink: false
+
+extra_css:
+  - pagefind/pagefind-component-ui.css
+  - stylesheets/extra.css
+
+extra_javascript:
+  - path: pagefind/pagefind-component-ui.js
+    type: module
+  - javascripts/search.js

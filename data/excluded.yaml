@@ -1,0 +1,28 @@
+# Repositories from the source lists that are deliberately left out.
+# scripts/categorize.py never adds them and drops them if present.
+- repo: https://github.com/leizongmin/js-xss
+  reason: Defensive HTML sanitizer library, not a testing tool.
+- repo: https://github.com/password123456/some-tweak-to-hide-jwt-payload-values
+  reason: Defensive notes, not a tool.
+- repo: https://github.com/adegans/Goosle
+  reason: Discontinued search engine, unrelated to security testing.
+- repo: https://github.com/tmux/tmux
+  reason: General-purpose terminal multiplexer.
+- repo: https://github.com/wezterm/wezterm
+  reason: General-purpose terminal emulator.
+- repo: https://github.com/qszhuan/hostsman
+  reason: General-purpose hosts-file editor.
+- repo: https://github.com/vavkamil/old-repos-backup
+  reason: Personal archive of unmaintained repositories.
+- repo: https://github.com/mrrobot1o1/OS-Downloads
+  reason: Operating-system download links, not a tool.
+- repo: https://github.com/patrickhener/invictus
+  reason: Practice target binary, not a tool.
+- repo: https://github.com/ProwlSec/hashcracker
+  reason: Tied to one simulator game, no general use.
+- repo: https://github.com/skyw4tch3r/RootKits-List-Download
+  reason: Malware download index.
+- repo: https://github.com/gkbrk/slowloris
+  reason: Denial-of-service tool.
+- repo: https://github.com/jasperan/whatsapp-osint
+  reason: Tracks private individuals' online presence.

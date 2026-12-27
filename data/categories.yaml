@@ -1,0 +1,78 @@
+# The taxonomy. `id` is the only legal value of a tool's `category`;
+# `order` controls the order of the README and of the site navigation.
+- id: recon-osint
+  title: Reconnaissance & OSINT
+  description: Asset discovery, open-source intelligence, crawling, screenshots, and secret hunting.
+  order: 1
+- id: subdomain-dns
+  title: Subdomain & DNS
+  description: Subdomain enumeration, DNS brute forcing and resolution, and takeover detection.
+  order: 2
+- id: scanning-enum
+  title: Scanning & Enumeration
+  description: Port, service, CMS, and vulnerability scanners, and service enumeration.
+  order: 3
+- id: web-app
+  title: Web Application
+  description: Testing for XSS, SQL injection, SSRF, CORS, request smuggling, and other web and API flaws.
+  order: 4
+- id: fuzzing
+  title: Fuzzing & Content Discovery
+  description: Fuzzers, directory and parameter brute forcing, and content discovery.
+  order: 5
+- id: exploitation
+  title: Exploitation Frameworks
+  description: Exploit frameworks, exploit collections, and exploitation helpers.
+  order: 6
+- id: post-exploitation-c2
+  title: Post-Exploitation & C2
+  description: Command and control, shells, tunnelling, pivoting, persistence, and lateral movement.
+  order: 7
+- id: priv-esc
+  title: Privilege Escalation
+  description: Local privilege escalation checks and techniques for Windows and Linux.
+  order: 8
+- id: active-directory
+  title: Active Directory
+  description: Enumeration and attacks against Active Directory, Kerberos, LDAP, and NTLM.
+  order: 9
+- id: credentials
+  title: Credential Access & Password
+  description: Credential dumping, password cracking, spraying, brute forcing, and phishing.
+  order: 10
+- id: wireless
+  title: Wireless
+  description: Wi-Fi, Bluetooth, and other radio attacks.
+  order: 11
+- id: network-mitm
+  title: Network & MITM
+  description: Sniffing, spoofing, man-in-the-middle, and network protocol attacks.
+  order: 12
+- id: cloud-container
+  title: Cloud & Container
+  description: AWS, Azure, GCP, Microsoft 365, Kubernetes, and container security testing.
+  order: 13
+- id: mobile
+  title: Mobile
+  description: Android and iOS application testing.
+  order: 14
+- id: reversing-binary
+  title: Reverse Engineering & Binary
+  description: Disassembly, debugging, binary analysis, and malware analysis.
+  order: 15
+- id: forensics-ir
+  title: Forensics & IR
+  description: Forensics, detection, threat hunting, and incident response.
+  order: 16
+- id: payloads-evasion
+  title: Payloads & Evasion
+  description: Payload generation, obfuscation, loaders, and antivirus and EDR evasion.
+  order: 17
+- id: wordlists
+  title: Wordlists & Payload Lists
+  description: Wordlists, payload collections, and the tools that generate them.
+  order: 18
+- id: misc
+  title: Miscellaneous & Reporting
+  description: Toolkits, cheat sheets, browser extensions, reporting, and everything else.
+  order: 19

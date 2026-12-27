@@ -1,0 +1,5 @@
+# Search index settings, read by `pagefind` when run from the repository root.
+site: site
+# Index only the category pages: one result per tool, none for the tag lists.
+glob: "categories/**/*.html"
+root_selector: ".md-content__inner"
